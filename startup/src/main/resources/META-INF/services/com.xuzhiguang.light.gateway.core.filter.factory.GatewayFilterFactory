@@ -1,0 +1,2 @@
+com.xuzhiguang.light.gateway.core.filter.factory.AsyncHttpRoutingGatewayFilterFactory
+com.xuzhiguang.light.gateway.core.filter.factory.WriteResponseGatewayFilterFactory
